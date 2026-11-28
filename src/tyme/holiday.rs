@@ -61,6 +61,10 @@ impl LegalHoliday {
             None
         }
     }
+    
+    pub fn get_index(&self) -> usize {
+        self.index
+    }
 
     pub fn get_day(&self) -> SolarDay {
         self.day
